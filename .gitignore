@@ -1,0 +1,7 @@
+.terraform*
+*.tfstate
+*.tfstate.backup
+.history
+
+app_deployed.txt
+cluster_provisioned.txt
